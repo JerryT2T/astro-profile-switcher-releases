@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "app": "astro-profile-switcher",
+  "name": "Astro Profile Switcher",
+  "version": "0.5.0",
+  "channel": "stable",
+  "tag": "v0.5.0",
+  "sourceRepo": "JerryT2T/astro-profile-switcher",
+  "sourceCommit": "83c9d97b1658acaa3e48a9146a74382c4dc34170",
+  "publishedAt": "2026-12-30T12:18:57.372Z",
+  "notesUrl": "https://github.com/JerryT2T/astro-profile-switcher-releases/releases/tag/v0.5.0",
+  "assets": [
+    {
+      "name": "astro-profile-switcher-portable-x64.zip",
+      "kind": "portable",
+      "size": 325969,
+      "sha256": "8034a12d4b30616e230dd08df52f0989beb3988d4f51041018b89eb2f04a03fc",
+      "url": "https://github.com/JerryT2T/astro-profile-switcher-releases/releases/download/v0.5.0/astro-profile-switcher-portable-x64.zip"
+    },
+    {
+      "name": "astro-profile-switcher.exe",
+      "kind": "exe",
+      "size": 703488,
+      "sha256": "7d389d79507c0286753b06cfb7fc4dd49bd6a95febb2b3c0ddac25c48d006d22",
+      "url": "https://github.com/JerryT2T/astro-profile-switcher-releases/releases/download/v0.5.0/astro-profile-switcher.exe"
+    },
+    {
+      "name": "latest.txt",
+      "kind": "other",
+      "size": 70,
+      "sha256": "cccd067626cd4bbcd7eae33fbf629866ff7e8b8f6c3254aba9c3871bf99bdac0",
+      "url": "https://github.com/JerryT2T/astro-profile-switcher-releases/releases/download/v0.5.0/latest.txt"
+    }
+  ],
+  "promotedFrom": "alpha",
+  "promotedAt": "2026-12-30T12:23:31.866Z"
+}
